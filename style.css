@@ -1,0 +1,17 @@
+
+.zag {
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+}
+
+.osnova {
+    display:flex;
+    justify-content:center;
+    border:30px groove salmon;
+    border-radius: 25px;
+    font-family: Book Antiqua;
+    font-size: xx-large;
+    background-color:color-mix(in srgb, salmon 75%, coral 25%);
+}
